@@ -1,0 +1,10 @@
+{
+    "database": {
+        "host": "localhost",
+        "port": 3306,
+        "name": "pharmacydb",
+        "user": "root",
+        "password": "root",
+        "parameters": "useSSL=false&serverTimezone=UTC"
+    }
+}
